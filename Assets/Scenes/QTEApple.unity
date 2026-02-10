@@ -128,8 +128,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 469941404}
-  - component: {fileID: 469941403}
-  - component: {fileID: 469941402}
+  - component: {fileID: 469941406}
+  - component: {fileID: 469941405}
   m_Layer: 0
   m_Name: GameFlowController
   m_TagString: Untagged
@@ -137,7 +137,22 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &469941402
+--- !u!4 &469941404
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 469941401}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.1028595, y: 2.2525291, z: -0.069430515}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &469941405
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -154,7 +169,7 @@ MonoBehaviour:
   shakeDuration: 0.6
   fallingApplePrefab: {fileID: 4924466356488017257, guid: e4feb21d2c2f81d42adc4dd8171c84f9, type: 3}
   dropSpawnPoint: {fileID: 8154393999099968122}
---- !u!114 &469941403
+--- !u!114 &469941406
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -168,23 +183,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   judge: {fileID: 2105744820}
   mover: {fileID: 2105744821}
-  apple: {fileID: 469941402}
+  apple: {fileID: 469941405}
   newtonState: {fileID: 1210071475}
---- !u!4 &469941404
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 469941401}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.1028595, y: 2.2525291, z: -0.069430515}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1210071471
 GameObject:
   m_ObjectHideFlags: 0
@@ -213,11 +213,11 @@ Transform:
   m_GameObject: {fileID: 1210071471}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: 0.34222016, w: 0.93961984}
-  m_LocalPosition: {x: 5.81, y: -3.19, z: 0.027541056}
+  m_LocalPosition: {x: 6.4569287, y: -2.45407, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2105744822}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 40.024}
 --- !u!212 &1210071473
 SpriteRenderer:
@@ -719,7 +719,6 @@ Transform:
   m_Children:
   - {fileID: 1567074700}
   - {fileID: 1249764836}
-  - {fileID: 1210071472}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2135674948
@@ -1003,6 +1002,7 @@ SceneRoots:
   m_Roots:
   - {fileID: 1785679617}
   - {fileID: 2105744822}
+  - {fileID: 1210071472}
   - {fileID: 8154393999099968122}
   - {fileID: 2135674951}
   - {fileID: 469941404}
