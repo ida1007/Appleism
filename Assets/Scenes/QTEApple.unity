@@ -430,6 +430,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1567074700}
   - component: {fileID: 1567074699}
+  - component: {fileID: 1567074701}
   m_Layer: 0
   m_Name: QTEMover
   m_TagString: Untagged
@@ -460,7 +461,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: -876546973899608171, guid: 2baa7b2d158391141a95e946974c7639, type: 3}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -507,6 +508,21 @@ Transform:
   m_Children: []
   m_Father: {fileID: 2105744822}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1567074701
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1567074698}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c12bc8dc95e69c4499b7b7e2e953224, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  judge: {fileID: 2105744820}
+  axis: 1
+  syncEveryFrame: 1
 --- !u!1 &1785679614
 GameObject:
   m_ObjectHideFlags: 0
@@ -680,15 +696,19 @@ MonoBehaviour:
   - result: 0
     min: 0
     max: 0.2
+    color: {r: 1, g: 1, b: 1, a: 0}
   - result: 1
     min: 0.2
     max: 0.6
+    color: {r: 0.81194276, g: 1, b: 0.51257855, a: 0}
   - result: 2
     min: 0.6
     max: 0.85
+    color: {r: 1, g: 0.8843133, b: 0.45098042, a: 0}
   - result: 3
     min: 0.85
     max: 1
+    color: {r: 1, g: 0.49371064, b: 0.49371064, a: 0}
 --- !u!114 &2105744821
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -717,8 +737,8 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1567074700}
   - {fileID: 1249764836}
+  - {fileID: 1567074700}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2135674948
@@ -732,7 +752,7 @@ GameObject:
   - component: {fileID: 2135674951}
   - component: {fileID: 2135674950}
   - component: {fileID: 2135674949}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Land
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -921,7 +941,6 @@ GameObject:
   - component: {fileID: 8154393999099968122}
   - component: {fileID: 1011181100001742892}
   - component: {fileID: 3473280399416760952}
-  - component: {fileID: 6613404206286313733}
   m_Layer: 0
   m_Name: Apple
   m_TagString: Untagged
@@ -965,22 +984,6 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 0.5
---- !u!114 &6613404206286313733
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2599922940084221390}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 350bade3ca5364d4e9a308e9dd8b231b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  Landed: 0
-  groundLayers:
-    serializedVersion: 2
-    m_Bits: 1
 --- !u!4 &8154393999099968122
 Transform:
   m_ObjectHideFlags: 0

@@ -7,6 +7,11 @@ public class FallingApple : MonoBehaviour
     [Tooltip("Ground Layer")]
     public LayerMask groundLayers;
 
+    void OnEnable()
+    {
+        Landed = false; // 生成重置
+    }
+
     void OnCollisionEnter2D(Collision2D col)
     {
         // 地面检测
